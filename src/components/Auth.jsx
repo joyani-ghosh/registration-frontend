@@ -16,7 +16,7 @@ function Auth() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const BASE_URL = "https://RegistrationForm-env.eba-zt7htwrh.ap-south-1.elasticbeanstalk.com/api";
+  const BASE_URL = "http://RegistrationForm-env.eba-zt7htwrh.ap-south-1.elasticbeanstalk.com/api";
 
 const handleSubmit = async (e) => {
   e.preventDefault();
