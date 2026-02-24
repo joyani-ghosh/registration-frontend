@@ -1,0 +1,53 @@
+.auth-container {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: 28px; /* Rounded preference */
+  padding: 3rem;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+input {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  padding: 12px 16px;
+  color: white;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  border-color: #ff7f50; /* Part of your coral gradient */
+}
+
+button.register-btn {
+  background: var(--primary-gradient);
+  color: white;
+  border: none;
+  border-radius: 999px; /* Pill shape preference */
+  padding: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: transform 0.2s ease;
+}
+
+button.register-btn:hover {
+  transform: scale(1.02);
+}
+
+.switch-link {
+  color: #888;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  cursor: pointer;
+}

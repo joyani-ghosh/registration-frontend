@@ -1,0 +1,86 @@
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Nature background image */
+  background: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=2070') no-repeat center center/cover;
+  position: relative;
+}
+
+/* Glassmorphic Card */
+.auth-card {
+  background: rgba(255, 255, 255, 0.05); /* Very light transparency */
+  backdrop-filter: blur(5px); /* This creates the glass effect */
+  -webkit-backdrop-filter: blur(15px);
+  padding: 3rem 2.5rem;
+  border-radius: 32px;
+  width: 90%;
+  max-width: 420px;
+  border: 1px solid rgba(255, 255, 255, 0.1); /* Subtle white border */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  text-align: center;
+}
+
+.auth-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  color: rgb(71, 66, 66);
+}
+
+.auth-subtitle {
+  color: rgba(71, 66, 66, 0.8);
+  margin-bottom: 2.5rem;
+}
+
+.auth-input {
+  width: 95%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+  color: rgb(0, 0, 0);
+  margin-bottom: 1.25rem;
+  transition: all 0.3s ease;
+}
+
+.auth-input::placeholder {
+  color: rgba(71, 66, 66, 0.6);
+}
+
+.auth-input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Matching the Button Gradient from the Image */
+.btn-primary {
+  width: 100%;
+  padding: 1rem;
+  background: linear-gradient(135deg, #91d83a 0%, #1be97b 100%);
+  color: white;
+  border: none;
+  border-radius: 999px; /* Pill shape from image */
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.switch-btn {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 2rem;
+  cursor: pointer;
+}
+
+.switch-btn span {
+  color: #1be97b;
+  font-weight: 700;
+  margin-left: 5px;
+  text-decoration: underline;
+}

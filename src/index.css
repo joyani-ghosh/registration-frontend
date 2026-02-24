@@ -1,0 +1,17 @@
+:root {
+  --primary-color: #6c33cf;
+  --bg-dark: #0d162b; /* Deep Navy/Slate */
+  --card-dark: #1c2739; /* Lighter slate for contrast */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-dark: rgba(255, 255, 255, 0.1);
+  
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  display: block; /* Overriding previous flex if necessary */
+}
